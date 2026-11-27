@@ -7,7 +7,6 @@
 
 @import "reset";
 @import "variables";
-// Syntax highlighting @import is at the bottom of this file
 
 /**************/
 /* BASE RULES */
@@ -90,56 +89,7 @@ h1 {
 
 }
 
-.fade {
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
-}
-
-span.highlight {
-  background-color: #ffffd0;
-}
-
 // Website specific
-
-#portrait {
-  border-radius: 50%;
-  width: 100%;
-  max-width: 100%
-}
-
-.project-thumbnail-parent {
-  display: grid;
-  grid-template-columns: 1fr;
-  justify-content: center;
-  align-items: center;
-
-  .project-thumbnail {
-    width: auto; 
-    height: auto; 
-    max-width: 100%;
-    
-    grid-row-start: 1;
-    grid-column-start: 1;
-
-    &.pre-hover {
-      z-index:2;
-    }
-    &.post-hover {
-      z-index:1;
-    }
-
-    // @include media-breakpoint-down(sm) {
-    //   max-width: 75%;
-    // }
-  }
-}
-
-.project-description {
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
-  padding-left: 1.5rem;
-}
 
 body {
   min-height: 100vh;
@@ -160,25 +110,6 @@ h1, h2, h3 {
   color: #999;
 }
 
-.modal-dialog{
-  max-width: 850px;   
-}
-
-// Publications
-
-.publication {
-  .authors {
-    a {
-      color: #e0e0e0;
-    }
-    a:focus,
-    a:hover {
-      color: #f09228;
-      text-decoration: none;
-    }
-  }
-}
-
 // Bootstrap-specific
 
 body {
@@ -189,14 +120,4 @@ body {
 
 .font-small {
   font-size: $font-size-small;
-}
-
-// Settled on moving the import of syntax highlighting to the bottom of the CSS
-// ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
-//@import "highlights";
-//@import "svg-icons";
-
-.code {
-  // @extend .text-monospace;
-  background-color: #f8f8f8;
 }

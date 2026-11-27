@@ -2,7 +2,7 @@ Hi there!
 
 I am now a research associate in geometric generative models applied to molecular data, working with [Michael Bronstein](https://www.cs.ox.ac.uk/people/michael.bronstein/) in Oxford.
 
-Before returning to academia, I used to work on uncertainty quantification and free energy perturbation with my beloved MLR team at Bayer in Berlin.
+Before returning to academia, I used to work on uncertainty quantification and free energy perturbation within the MLR team at Bayer in Berlin.
 
 I did a short postdoc at Aalto University with Vikas Garg and Markus Heinonen. I was incredibly lucky to do my PhD with Søren Hauberg and Georgios Arvanitidis, on differential geometry in machine learning. You can read my thesis [here](https://orbit.dtu.dk/en/publications/differential-geometric-approaches-to-machine-learning/).
 
